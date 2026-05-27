@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Khánh Linh - Portfolio</title>
+  <meta name="description" content="Portfolio cá nhân chuyên nghiệp của Nguyễn Khánh Linh - Intern Marketing & Intern International Business Communication. Thiết kế mang phong cách Premium Glassmorphism sang trọng và hiện đại.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Pool Image from shinchan.jpg with Glass Overlay -->
+  <div class="pool-container"></div>
+  
+  <!-- High-performance Water Ripple Canvas -->
+  <canvas id="water-canvas"></canvas>
+  <div class="sun-rays"></div>
+
+  <!-- Toast Notification Container for Modern Easter Eggs -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Main App Wrapper -->
+  <div class="app-wrapper">
+    
+    <!-- Minimalist Glass Navigation Header -->
+    <header>
+      <div class="logo-section">
+        <div class="logo-icon" id="logo-icon">
+          <!-- Sleek minimalist luxury polygon diamond / star -->
+          <svg viewBox="0 0 100 100" width="22" height="22">
+            <polygon points="50,10 85,35 85,75 50,95 15,75 15,35" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h1 class="logo-text">KhanhLinh.darl</h1>
+      </div>
+      
+      <!-- Minimalist Navigation Bar -->
+      <nav class="nav-bus">
+        <button class="nav-item active" onclick="switchTab('trang-chu')">🏠 Trang Chủ</button>
+        <button class="nav-item" onclick="switchTab('ve-toi')">🎒 Về Tôi</button>
+        <button class="nav-item" onclick="switchTab('kinh-nghiem')">💼 Kinh Nghiệm</button>
+        <button class="nav-item" onclick="switchTab('ky-nang')">🖍️ Kỹ Năng</button>
+        <button class="nav-item" onclick="switchTab('lien-he')">📮 Liên Hệ</button>
+      </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+      <div class="tab-content">
+
+        <!-- ==========================================
+             TAB 1: TRANG CHỦ (HERO SECTION)
+             ========================================== -->
+        <section class="tab-pane active" id="trang-chu">
+          <div class="hero-grid">
+            <div class="hero-info">
+              <div class="welcome-badge">✦ Welcome to my workspace</div>
+              <h2 class="hero-name">Nguyễn Khánh Linh</h2>
+              <div class="hero-title-list">
+                <div class="hero-title">Intern Marketing</div>
+                <div class="hero-title sub">Intern International Business Communication</div>
+              </div>
+              <p class="hero-bio">
+                Chào bạn! Mình là Khánh Linh, hiện là sinh viên chuyên ngành Kinh doanh Quốc tế tại Đại học Ngoại thương. Với đam mê mãnh liệt trong lĩnh vực Truyền thông & Marketing, kết hợp cùng tư duy thẩm mỹ nhiếp ảnh tự do, mình luôn nỗ lực kiến tạo những chiến dịch sáng tạo và truyền tải thông điệp trọn vẹn đến cộng đồng. Ghé thăm portfolio kính mờ để khám phá hành trình của mình nhé!
+              </p>
+              <div class="hero-buttons">
+                <a href="CV NGUYỄN KHÁNH LINH .png" download class="btn-premium btn-primary">
+                  <span>📥 Tải CV Bản Gốc</span>
+                </a>
+                <button onclick="switchTab('lien-he')" class="btn-premium btn-secondary">
+                  <span>✉️ Kết Nối Ngay</span>
+                </button>
+              </div>
+            </div>
+            
+            <div class="hero-visual">
+              <!-- Floating Glass Swim Ring Avatar -->
+              <div class="avatar-swim-ring" id="hero-avatar">
+                <div class="swim-ring-bg"></div>
+                <div class="avatar-image-container">
+                  <img src="avatar.png" alt="Nguyễn Khánh Linh" class="avatar-image">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             TAB 2: VỀ TÔI & HỌC VẤN (ABOUT SECTION)
+             ========================================== -->
+        <section class="tab-pane" id="ve-toi">
+          <div class="about-grid">
+            <!-- Career Objectives -->
+            <div class="glass-card">
+              <h3 class="glass-title">Mục Tiêu Nghề Nghiệp</h3>
+              
+              <div class="goal-block">
+                <h4 class="goal-title">Mục tiêu ngắn hạn (3 - 6 tháng)</h4>
+                <p class="goal-desc">Học hỏi, tích cực tích lũy kinh nghiệm thực chiến và không ngừng nâng cao các kĩ năng chuyên môn liên quan đến lĩnh vực Truyền thông & Marketing trong môi trường năng động.</p>
+              </div>
+              
+              <div class="goal-block" style="margin-bottom: 0;">
+                <h4 class="goal-title">Mục tiêu dài hạn (6 tháng - 1 năm)</h4>
+                <p class="goal-desc">Được tin tưởng giao phó thực hiện các chiến dịch quan trọng, phát huy tối đa tư duy sáng tạo và chính thức trở thành nhân viên đồng hành lâu dài cùng sự phát triển của doanh nghiệp.</p>
+              </div>
+            </div>
+
+            <!-- Education timeline & achievements -->
+            <div class="glass-card">
+              <h3 class="glass-title">Hành Trình Học Vấn</h3>
+              
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-badge">🎓</div>
+                  <div class="timeline-content">
+                    <span class="timeline-date">2024 - 2028</span>
+                    <h4 class="timeline-title">Đại Học Ngoại Thương (FTU)</h4>
+                    <span class="timeline-subtitle">Sinh viên Chuyên ngành Kinh doanh Quốc tế</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Badges / Stickers Certs -->
+              <div class="cert-stickers">
+                <div class="cert-sticker">
+                  <span>🇬🇧</span>
+                  <strong>IELTS 7.5</strong>
+                </div>
+                <div class="cert-sticker">
+                  <span>🇨🇳</span>
+                  <strong>HSK 5 & HSKK CC</strong>
+                </div>
+                <div class="cert-sticker">
+                  <span>💻</span>
+                  <strong>MOS Excel, Word, PPT</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             TAB 3: KINH NGHIỆM THỰC TẾ (EXPERIENCE SECTION)
+             ========================================== -->
+        <section class="tab-pane" id="kinh-nghiem">
+          <div class="experience-container">
+            <h3 class="glass-title" style="margin-bottom: 2rem; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,0.15);">Kinh Nghiệm Thực Tế</h3>
+            
+            <div class="experience-rail">
+              <!-- Stop 1: Lumode.Cine -->
+              <div class="experience-station">
+                <div class="station-node"></div>
+                <div class="station-card">
+                  <div class="station-header">
+                    <div>
+                      <h4 class="station-title">Sáng lập Dự Án Thiện Nguyện Gây Quỹ</h4>
+                      <div class="station-org">Dự án Lumode.Cine - Chụp ảnh onsite gây quỹ hỗ trợ bệnh nhân ung thư</div>
+                    </div>
+                    <span class="station-date">2024 - 2025</span>
+                  </div>
+                  <ul class="station-bullets">
+                    <li>Thành công thu được doanh thu <span class="kpi-bubble">hơn 5 triệu đồng</span> chỉ sau 3 ngày hoạt động thực tế với hơn 80 lượt khách trực tiếp đi cùng các khoản ủng hộ online từ xa.</li>
+                    <li>Lên chiến dịch tuyên truyền dự án trên 2 nền tảng Facebook và Threads tiếp cận thành công <span class="kpi-bubble yellow">hơn 70.000 người</span> với gần 500 lượt chia sẻ tự nhiên.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Stop 2: Đoàn FTU -->
+              <div class="experience-station">
+                <div class="station-node"></div>
+                <div class="station-card">
+                  <div class="station-header">
+                    <div>
+                      <h4 class="station-title">Thành viên Ban Thông Tin Tuyên Truyền</h4>
+                      <div class="station-org">Đoàn Thanh niên Trường Đại học Ngoại thương (FTU)</div>
+                    </div>
+                    <span class="station-date">2024 - 2025</span>
+                  </div>
+                  <ul class="station-bullets">
+                    <li>Đảm nhận đồng thời vị trí Media (Quay phim, chụp ảnh) và Content Writer viết bài truyền thông chính thức.</li>
+                    <li>Sản xuất hơn 10 bài đăng trên fanpage chính thức; Đóng góp 5 bài đăng hình ảnh đạt tương tác trung bình cao từ <span class="kpi-bubble">250 - 700 reacts/bài</span> không qua quảng cáo.</li>
+                    <li>Photographer tác nghiệp tại các sự kiện quy mô lớn cấp trường được tổ chức bởi Đoàn Trường.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Stop 3: Nhiếp ảnh tự do -->
+              <div class="experience-station">
+                <div class="station-node"></div>
+                <div class="station-card">
+                  <div class="station-header">
+                    <div>
+                      <h4 class="station-title">Nhiếp Ảnh Gia Tự Do (Freelancer)</h4>
+                      <div class="station-org">Xây dựng thương hiệu cá nhân đa kênh (Facebook, Threads, Tiktok)</div>
+                    </div>
+                    <span class="station-date">2023 - Nay</span>
+                  </div>
+                  <ul class="station-bullets">
+                    <li>Xây dựng Threads chuyên nghiệp: Đạt trung bình khoảng <span class="kpi-bubble yellow">30.000 lượt truy cập</span> hằng tháng. Hiệu suất bùng nổ cao nhất đạt <span class="kpi-bubble">200.000 lượt/tháng</span>.</li>
+                    <li>Kênh TikTok: Xây dựng tuyến nội dung nhiếp ảnh nghệ thuật, sở hữu nhiều video đạt lượt xem tích cực dao động từ <span class="kpi-bubble">1.000 - 250.000 views</span>.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Stop 4: Sự kiện Quân Sự -->
+              <div class="experience-station">
+                <div class="station-node"></div>
+                <div class="station-card">
+                  <div class="station-header">
+                    <div>
+                      <h4 class="station-title">Thành viên Ban Ý Tưởng Sự Kiện Quân Sự</h4>
+                      <div class="station-org">Đêm GALA Văn Nghệ VITRI 2025</div>
+                    </div>
+                    <span class="station-date">2024 - 2025</span>
+                  </div>
+                  <ul class="station-bullets">
+                    <li>Nghiên cứu & Lên ý tưởng concept xuyên suốt cho toàn bộ ấn phẩm truyền thông và đêm đại nhạc hội VITRI 2025.</li>
+                    <li>Trực tiếp thiết kế thẻ chạy (run card) tối ưu cho chương trình; thiết lập kế hoạch chi tiết bao gồm dự trù kinh phí chặt chẽ, hậu cần và bố trí nhân lực.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Stop 5: Trưởng ban THPT Vĩnh Phúc -->
+              <div class="experience-station">
+                <div class="station-node"></div>
+                <div class="station-card">
+                  <div class="station-header">
+                    <div>
+                      <h4 class="station-title">Trưởng Ban Truyền Thông CLB Bóng Chuyền</h4>
+                      <div class="station-org">CLB Bóng chuyền THPT Chuyên Vĩnh Phúc</div>
+                    </div>
+                    <span class="station-date">2022 - 2023</span>
+                  </div>
+                  <ul class="station-bullets">
+                    <li>Chịu trách nhiệm quản lý timeline, phân công nhân lực, tổ chức thành công các giải đấu bóng chuyền mở rộng & nội bộ.</li>
+                    <li>Sáng tạo nội dung không sử dụng ads, đạt tương tác trung bình từ <span class="kpi-bubble">150 - 250 reacts/bài</span> (tỷ lệ tương tác ~20%).</li>
+                    <li>Giúp trang tăng trưởng mạnh mẽ <span class="kpi-bubble yellow">hơn 1.000 followers mới</span> chỉ sau 2 mùa giải nắm quyền.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             TAB 4: BỘ KỸ NĂNG (SKILLS SECTION)
+             ========================================== -->
+        <section class="tab-pane" id="ky-nang">
+          <div class="skills-intro">✦ Tổng quan bộ kỹ năng chuyên môn được tích lũy thực tế qua các chiến dịch ✦</div>
+          
+          <div class="sticker-book">
+            <!-- Skill 1 -->
+            <div class="sticker-slot">
+              <div class="sticker-header">
+                <span class="sticker-icon">📱</span>
+                <h4 class="sticker-title">Quản Lý Kênh Mạng Xã Hội</h4>
+              </div>
+              <p class="sticker-desc">Quản lý đa nền tảng tốt (Facebook, TikTok, Threads). Phát triển thương hiệu cá nhân bền vững và tăng tương tác hữu cơ.</p>
+              <div class="crayon-progress-bar">
+                <div class="crayon-progress-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <!-- Skill 2 -->
+            <div class="sticker-slot">
+              <div class="sticker-header">
+                <span class="sticker-icon">🎪</span>
+                <h4 class="sticker-title">Tổ Chức Sự Kiện</h4>
+              </div>
+              <p class="sticker-desc">Kinh nghiệm thực tế điều phối 3 sự kiện lớn cấp trường và 1 sự kiện thiện nguyện onsite gây quỹ hỗ trợ bệnh nhân.</p>
+              <div class="crayon-progress-bar">
+                <div class="crayon-progress-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <!-- Skill 3 -->
+            <div class="sticker-slot">
+              <div class="sticker-header">
+                <span class="sticker-icon">🎨</span>
+                <h4 class="sticker-title">Thiết Kế Ấn Phẩm</h4>
+              </div>
+              <p class="sticker-desc">Sử dụng Canva vô cùng thành thạo, kết hợp thiết kế vector cơ bản bằng phần mềm Adobe Illustrator vẽ ấn phẩm.</p>
+              <div class="crayon-progress-bar">
+                <div class="crayon-progress-fill" style="width: 80%;"></div>
+              </div>
+            </div>
+
+            <!-- Skill 4 -->
+            <div class="sticker-slot">
+              <div class="sticker-header">
+                <span class="sticker-icon">📷</span>
+                <h4 class="sticker-title">Quay Chụp & Hậu Kỳ</h4>
+              </div>
+              <p class="sticker-desc">Gu thẩm mỹ nhiếp ảnh tốt (>1 năm), sử dụng máy ảnh chuyên nghiệp tốt, thành thạo chỉnh video CapCut & chỉnh màu Lightroom.</p>
+              <div class="crayon-progress-bar">
+                <div class="crayon-progress-fill" style="width: 88%;"></div>
+              </div>
+            </div>
+
+            <!-- Skill 5 -->
+            <div class="sticker-slot">
+              <div class="sticker-header">
+                <span class="sticker-icon">💾</span>
+                <h4 class="sticker-title">Tin Học Văn Phòng</h4>
+              </div>
+              <p class="sticker-desc">Thành thạo Word, PowerPoint, Excel (Đạt 3 chứng chỉ MOS 2023) cùng các ứng dụng lưu trữ Google Forms, Drive, Calendar.</p>
+              <div class="crayon-progress-bar">
+                <div class="crayon-progress-fill" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <!-- Skill 6 -->
+            <div class="sticker-slot">
+              <div class="sticker-header">
+                <span class="sticker-icon">⏰</span>
+                <h4 class="sticker-title">Quản Lý Thời Gian</h4>
+              </div>
+              <p class="sticker-desc">Biết cách sắp xếp các đầu việc một cách khoa học, đặt việc quan trọng lên hàng đầu để luôn hoàn thành đúng hạn KPI.</p>
+              <div class="crayon-progress-bar">
+                <div class="crayon-progress-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             TAB 5: LIÊN HỆ (CONTACT SECTION)
+             ========================================== -->
+        <section class="tab-pane" id="lien-he">
+          <div class="contact-grid">
+            <!-- Mailbox card -->
+            <div class="glass-card mailbox-card">
+              <h3 class="glass-title">Thông Tin Liên Hệ</h3>
+              
+              <div class="contact-info-list">
+                <!-- Phone -->
+                <a href="tel:0976239843" class="contact-info-item">
+                  <div class="contact-icon-box">📞</div>
+                  <div class="contact-text-box">
+                    <span class="contact-label">Điện thoại</span>
+                    <span class="contact-val">0976 239 843</span>
+                  </div>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:dariouslynn216@gmail.com" class="contact-info-item">
+                  <div class="contact-icon-box">✉️</div>
+                  <div class="contact-text-box">
+                    <span class="contact-label">Thư điện tử</span>
+                    <span class="contact-val">dariouslynn216@gmail.com</span>
+                  </div>
+                </a>
+
+                <!-- Address -->
+                <div class="contact-info-item">
+                  <div class="contact-icon-box">📍</div>
+                  <div class="contact-text-box">
+                    <span class="contact-label">Địa chỉ</span>
+                    <span class="contact-val">Võ Chí Công, Hà Nội</span>
+                  </div>
+                </div>
+              </div>
+
+              <div style="text-align: center; margin-top: 1rem; border-top: 1px solid rgba(15,23,42,0.06); padding-top: 1.5rem;">
+                <p style="font-size: 0.9rem; font-weight: 500; color: #64748b;">“Linh sẽ phản hồi các câu hỏi sớm nhất có thể!”</p>
+              </div>
+            </div>
+
+            <!-- Letter-like contact form -->
+            <div class="glass-card letter-card">
+              <form class="letter-form" onsubmit="handleFormSubmit(event)">
+                <h3 class="glass-title" style="font-size: 1.8rem;">Gửi Lời Nhắn</h3>
+                
+                <div class="form-group">
+                  <label for="user-name">Họ và tên:</label>
+                  <input type="text" id="user-name" class="crayon-input" placeholder="Họ và tên của bạn..." required>
+                </div>
+
+                <div class="form-group">
+                  <label for="user-email">Địa chỉ Email:</label>
+                  <input type="email" id="user-email" class="crayon-input" placeholder="diachi@email.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="user-msg">Nội dung tin nhắn:</label>
+                  <textarea id="user-msg" class="crayon-input" placeholder="Hãy viết tin nhắn gửi tới Khánh Linh ở đây..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-premium btn-primary" style="align-self: flex-start; margin-top: 0.5rem;">
+                  <span>🚀 Gửi Tin Nhắn</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Sleek Glass Apple-style Mini Music Player Widget -->
+    <div class="cassette-player">
+      <div class="music-visualizer-mini" id="music-visualizer">
+        <div class="music-bar"></div>
+        <div class="music-bar"></div>
+        <div class="music-bar"></div>
+        <div class="music-bar"></div>
+      </div>
+      <div class="player-info-sleek">
+        <span class="player-title-sleek">Pool Ambient</span>
+        <span class="player-state-sleek" id="player-state">Stopped</span>
+      </div>
+      <div class="player-controls-sleek">
+        <button class="player-btn-circle" id="btn-music-play" onclick="toggleMusic()">▶</button>
+        <button class="player-btn-circle" id="btn-music-mute" onclick="toggleMute()">🔊</button>
+      </div>
+      <audio id="bg-audio" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <!-- Elegant Floating Spheres (Easter Eggs) -->
+    <!-- Bạch tuyết Shiro floating -->
+    <div class="water-decorator" id="dec-shiro" onclick="characterSpeak('shiro')" title="Bạch Tuyết Shiro">
+      <!-- Handdrawn cute Shiro SVG floating -->
+      <svg viewBox="0 0 100 100">
+        <!-- Head -->
+        <circle cx="50" cy="50" r="28" fill="#ffffff" stroke="#0ea5e9" stroke-width="3" />
+        <!-- Ears -->
+        <ellipse cx="22" cy="46" rx="6" ry="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="3" transform="rotate(-15 22 46)" />
+        <ellipse cx="78" cy="46" rx="6" ry="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="3" transform="rotate(15 78 46)" />
+        <!-- Eyes -->
+        <circle cx="41" cy="45" r="3" fill="#0f172a" />
+        <circle cx="59" cy="45" r="3" fill="#0f172a" />
+        <!-- Nose -->
+        <ellipse cx="50" cy="52" rx="4" ry="2.5" fill="#0f172a" />
+        <!-- Cheeks -->
+        <circle cx="34" cy="53" r="3" fill="#fecdd3" />
+        <circle cx="66" cy="53" r="3" fill="#fecdd3" />
+      </svg>
+    </div>
+
+    <!-- Buriburi Zaemon floating -->
+    <div class="water-decorator" id="dec-buriburi" onclick="characterSpeak('buriburi')" title="Buriburi Zaemon">
+      <!-- Cute Buriburi Zaemon Pig face SVG -->
+      <svg viewBox="0 0 100 100">
+        <!-- Head -->
+        <circle cx="50" cy="50" r="28" fill="#fecdd3" stroke="#0d9488" stroke-width="3" />
+        <!-- Snout (Pig nose) -->
+        <ellipse cx="50" cy="55" rx="10" ry="7" fill="#ffe4e6" stroke="#0d9488" stroke-width="2.5" />
+        <circle cx="46" cy="55" r="2" fill="#0f172a" />
+        <circle cx="54" cy="55" r="2" fill="#0f172a" />
+        <!-- Ears -->
+        <polygon points="28,28 38,36 26,42" fill="#fecdd3" stroke="#0d9488" stroke-width="2.5" stroke-linejoin="round" />
+        <polygon points="72,28 62,36 74,42" fill="#fecdd3" stroke="#0d9488" stroke-width="2.5" stroke-linejoin="round" />
+        <!-- Eyes -->
+        <circle cx="40" cy="42" r="3" fill="#0f172a" />
+        <circle cx="60" cy="42" r="3" fill="#0f172a" />
+      </svg>
+    </div>
+
+    <!-- Action Kamen floating -->
+    <div class="water-decorator" id="dec-actionkamen" onclick="characterSpeak('action')" title="Action Kamen">
+      <!-- Action Kamen Mask SVG -->
+      <svg viewBox="0 0 100 100">
+        <!-- Shield body -->
+        <polygon points="50,15 80,30 75,75 50,85 25,75 20,30" fill="#bae6fd" stroke="#0ea5e9" stroke-width="3.5" stroke-linejoin="round" />
+        <!-- Mask eyes -->
+        <path d="M 33 42 Q 42 37 50 47 Q 58 37 67 42 Q 62 55 50 50 Q 38 55 33 42 Z" fill="#0ea5e9" />
+        <circle cx="41" cy="45" r="2.5" fill="#ffffff" />
+        <circle cx="59" cy="45" r="2.5" fill="#ffffff" />
+        <!-- Red star -->
+        <circle cx="50" cy="65" r="7" fill="#f43f5e" />
+      </svg>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
